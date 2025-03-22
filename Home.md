@@ -7,7 +7,7 @@ This is an expansive mod that introduces intimate interactions between playable 
 **_However, smaller mods (such as 99 Saves) may still work, as long as they are installed AFTER this mod._** 
 
 
-## **✨ List of Features ✨** <br>
+## **List of Features ✨** <br>
 🔞 Explicit scenes between characters <br>
 🔗 Domination system – Enemies can subdue the player (this feature can be disabled) <br>
 🔮 New spells <br>
@@ -35,7 +35,7 @@ Right after you transition from Central Prehevil to East Prehevil, you will find
 ![symbol](https://github.com/user-attachments/assets/e43d83b1-7fe6-4e52-9f6f-52e2e8063485)
 
 
-## ❤️‍🔥 Consent & Mood Mechanics ❤️‍🔥
+## **Consent & Mood Mechanics ❤️‍🔥**
 
 💬 When interacting in the ritualistic symbols, the character can accept or reject advances. (The system works as follows: Brown Beds have a 50/50 chance  of the character accepting and Red Beds have a 60/40 chance) <br>
 ![BTSASA](https://github.com/user-attachments/assets/f4d13831-bef2-4759-8580-de4d2ef74d37) <br>
@@ -47,7 +47,7 @@ _In this example, Abella refuses the player's flirts._
 🔞 Patreon Version: Allows manual climax control during scenes. <br>
 😈 If defeated by certain creatures, and the option is enabled, submission scenes may trigger, with possible special death scenes.
 
-### 🕊️ Calming Partners
+### **Calming Partners 🕊️**
 If a character gets **irritated**, they will refuse any flirt until calmed down. They calm down over time or with these items:
 * Abella – Dried Meat 🥩
 * Marina – Arm ✋
