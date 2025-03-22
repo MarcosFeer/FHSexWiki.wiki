@@ -35,15 +35,25 @@ Right after you transition from Central Prehevil to East Prehevil, you will find
 ![symbol](https://github.com/user-attachments/assets/e43d83b1-7fe6-4e52-9f6f-52e2e8063485)
 
 
-
 ## ❤️‍🔥 Consent & Mood Mechanics ❤️‍🔥
 
 💬 When interacting in the ritualistic symbols, the character can accept or reject advances. (The system works as follows: Brown Beds have a 50/50 chance  of the character accepting and Red Beds have a 60/40 chance) <br>
 ![BTSASA](https://github.com/user-attachments/assets/f4d13831-bef2-4759-8580-de4d2ef74d37) <br>
-In this example, Abella
+_In this example, Abella refuses the player's flirts._
 
-😡 Rejection may cause irritation, requiring a specific calming item (see "Calming Partners" section). <br>
+😡 Rejection may cause **irritation**, requiring a specific calming item (see "Calming Partners" section). <br>
 ❤️ If accepted, the couple engages in an intimate scene, affecting sanity and hunger (-20 hunger, + sanity). <br>
 💞 Relationship progression makes future interactions easier, and rejections won’t cause irritation anymore. <br>
 🔞 Patreon Version: Allows manual climax control during scenes. <br>
-If defeated by certain creatures, and the option is enabled, submission scenes may trigger, with possible special death scenes. 
+😈 If defeated by certain creatures, and the option is enabled, submission scenes may trigger, with possible special death scenes.
+
+### 🕊️ Calming Partners
+If a character gets **irritated**, they will refuse any flirt until calmed down. They calm down over time or with these items:
+* Abella – Dried Meat 🥩
+* Marina – Arm ✋
+* Olivia – Green Herb 🌿
+* Karin – Goulash 🍲
+* Levi – Heroin 💉
+* Daan – Matches 🔥
+* Osaa – Rust-Coloured Pearl 🔴
+* Marcoh – Salami 🥓
