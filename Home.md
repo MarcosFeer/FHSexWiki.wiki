@@ -38,7 +38,10 @@ Right after you transition from Central Prehevil to East Prehevil, you will find
 
 ## ❤️‍🔥 Consent & Mood Mechanics ❤️‍🔥
 
-💬 When interacting in the ritualistic symbols, the character can accept or reject advances. (The system works as follows: brown beds have a 50/50 chance  of the character accepting and red beds have a 60/40 chance) <br>
+💬 When interacting in the ritualistic symbols, the character can accept or reject advances. (The system works as follows: Brown Beds have a 50/50 chance  of the character accepting and Red Beds have a 60/40 chance) <br>
+![BTSASA](https://github.com/user-attachments/assets/f4d13831-bef2-4759-8580-de4d2ef74d37) <br>
+In this example, Abella
+
 😡 Rejection may cause irritation, requiring a specific calming item (see "Calming Partners" section). <br>
 ❤️ If accepted, the couple engages in an intimate scene, affecting sanity and hunger (-20 hunger, + sanity). <br>
 💞 Relationship progression makes future interactions easier, and rejections won’t cause irritation anymore. <br>
